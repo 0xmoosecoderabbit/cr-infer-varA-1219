@@ -1,0 +1,7 @@
+[
+  {
+    "directory": "/home/jailuser/git",
+    "command": "clang -c probe.c",
+    "file": "/home/jailuser/git/probe.c"
+  }
+]
